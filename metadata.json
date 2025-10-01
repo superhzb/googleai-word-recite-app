@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Flashcards",
+  "description": "An Anki-like word recite app that uses Gemini to generate example sentences for context, helping you learn vocabulary more effectively.",
+  "requestFramePermissions": []
+}
